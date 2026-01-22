@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "AppraisalReportInfoApp": {
+      "commandName": "Project",
+      "commandLineArgs": "appraisalbatch output\r\n--year \"2025\"\r\n--area \"13\"\r\n--division \"00\"\r\n--outdir \"D:\\Test\""
+    }
+  }
+}
